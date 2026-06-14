@@ -32,9 +32,12 @@ If any check fails, fix the script and regenerate.
 In WebUI, check:
 
 - each added expression at 0.25, 0.5, 1.0,
+- button-first WebUI presets such as Happy, Angry, Sad, Surprised, Worried, and Wink,
+- one-shot motions such as Laugh, Pout, and Teary when supported,
 - important combinations,
 - blink + emotion interaction,
 - viseme + emotion interaction,
+- face and upper-body framing while `webui/public/idle_loop.vrma` is playing,
 - whether recommended intensity should be capped below 1.0.
 
 If a shape is bad, either remove it, lower the recommended intensity, or mark it experimental.

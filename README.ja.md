@@ -70,7 +70,12 @@ Required workflow:
 - verify GLB/VRM structure,
 - generate an expression manifest,
 - run at least three self-review passes using harness/self-review-loop.md,
-- prepare the output so I can load it in webui/ and inspect all expressions.
+- prepare the output so I can load it in webui/ and inspect all expressions,
+- evaluate the result with the button-first WebUI, not only with raw sliders,
+- make Happy / Angry / Sad / Surprised / Worried / Wink and the one-shot motions such as Laugh / Pout / Teary look natural when the model supports them,
+- document recommended preset intensities and any one-shot motion recipes in EXPRESSIONS.md,
+- lower recommended intensities or mark expressions as experimental/unsupported if they look too strong or broken in WebUI,
+- assume webui/public/idle_loop.vrma is used for the preview and check the face and upper-body framing with that idle motion.
 
 Expected outputs under workspaces/my-model/output/:
 - avatar_extended.vrm
@@ -80,6 +85,7 @@ Expected outputs under workspaces/my-model/output/:
 - VERIFY.md
 - SELF_REVIEW.md
 - scripts used for this specific model
+- preset and motion notes in EXPRESSIONS.md
 ```
 
 ### 4. WebUIで見た目を確認する
@@ -92,7 +98,9 @@ npm install
 npm run dev
 ```
 
-表示されたViteのURLを開き、ファイルピッカーから生成済みVRMを読み込んでください。VRM内の表情が自動でスライダーとして表示されます。
+表示されたViteのURLを開き、ファイルピッカーから生成済みVRMを読み込んでください。プリセットボタンや短い表情アニメのボタンで動きを確認できます。細かい確認が必要な場合は、Advancedのスライダーも使えます。
+
+WebUIには、プレビュー時に腕が広がったポーズのままになりにくいよう、待機モーション用の `idle_loop.vrma` を同梱しています。このファイルは pixiv の ChatVRM 由来のMITライセンス配布物です。詳細は [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) を確認してください。
 
 ## リポジトリ構成
 
@@ -105,6 +113,7 @@ docs/prompts/                     Codex / Claude Code 用プロンプト
 harness/                          チェックリスト、セルフレビュー、完了条件
 templates/                        INSPECTION / PLAN / EXPRESSIONS などのテンプレート
 webui/                            ローカル確認用WebUI
+THIRD_PARTY_NOTICES.md            同梱している第三者配布物の表記
 ```
 
 ## このリポジトリの考え方

@@ -55,7 +55,12 @@ Create an AITuber-friendly extended VRM with code-addressable expressions, follo
 - verify GLB/VRM structure,
 - generate an expression manifest,
 - run at least three self-review passes using harness/self-review-loop.md,
-- prepare the output so I can load it in webui/ and inspect all expressions.
+- prepare the output so I can load it in webui/ and inspect all expressions,
+- evaluate the result with the button-first WebUI, not only with raw sliders,
+- make Happy / Angry / Sad / Surprised / Worried / Wink and the one-shot motions such as Laugh / Pout / Teary look natural when the model supports them,
+- document recommended preset intensities and any one-shot motion recipes in EXPRESSIONS.md,
+- lower recommended intensities or mark expressions as experimental/unsupported if they look too strong or broken in WebUI,
+- assume webui/public/idle_loop.vrma is used for the preview and check the face and upper-body framing with that idle motion.
 
 Expected outputs under workspaces/my-model/output/:
 - avatar_extended.vrm
@@ -65,6 +70,7 @@ Expected outputs under workspaces/my-model/output/:
 - VERIFY.md
 - SELF_REVIEW.md
 - scripts used for this specific model
+- preset and motion notes in EXPRESSIONS.md
 ```
 
 5. After the agent finishes, preview the generated VRM.
@@ -75,7 +81,9 @@ npm install
 npm run dev
 ```
 
-Open the URL shown by Vite. Use the file picker to load `workspaces/my-model/output/avatar_extended.vrm`, then test expressions from the generated `EXPRESSIONS.md`.
+Open the URL shown by Vite. Use the file picker to load `workspaces/my-model/output/avatar_extended.vrm`, then test presets, one-shot motions, and expressions from the generated `EXPRESSIONS.md`.
+
+The WebUI bundles an idle VRMA motion so avatars do not stay in a T-pose or arms-out pose during preview. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution.
 
 ## What The Agent Must Do
 
@@ -102,6 +110,7 @@ docs/                             Detailed workflow, success contract, and deriv
 docs/prompts/                     Ready-to-paste prompts for Codex and Claude Code
 templates/                        Output report and manifest templates
 webui/                            Local expression preview UI
+THIRD_PARTY_NOTICES.md            Third-party asset attribution
 ```
 
 ## Public Repository Safety

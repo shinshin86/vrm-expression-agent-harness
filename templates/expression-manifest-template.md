@@ -46,6 +46,16 @@ vrm.expressionManager.update();
 []
 ```
 
+## WebUI Presets
+
+| Button | Parts | Recommended notes |
+|---|---|---|
+
+## One-Shot Motions
+
+| Motion | Sequence | Recommended notes |
+|---|---|---|
+
 ## Notes
 
 - Generated VRM inherits the original license.

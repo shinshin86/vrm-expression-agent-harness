@@ -3,42 +3,75 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>VRM Expression Preview</title>
+  <title>VRM Expression Demo</title>
   <link rel="icon" href="data:," />
   <style>
     * { box-sizing: border-box; }
-    body { margin: 0; overflow: hidden; font-family: system-ui, sans-serif; background: #16181d; color: #eef1f5; }
+    body { margin: 0; overflow: hidden; font-family: system-ui, sans-serif; background: #17191f; color: #eef1f5; }
     #app { position: fixed; inset: 0; }
-    #panel { position: fixed; inset: 0 auto 0 0; width: 360px; overflow: auto; padding: 14px; background: rgba(18,20,25,.94); border-right: 1px solid rgba(255,255,255,.08); }
-    h1 { margin: 0 0 12px; font-size: 16px; }
+    #panel {
+      position: fixed; inset: 0 auto 0 0; width: 360px; overflow: auto; padding: 14px;
+      background: rgba(18,20,25,.94); border-right: 1px solid rgba(255,255,255,.08);
+    }
+    h1 { margin: 0 0 12px; font-size: 17px; }
     h2 { margin: 18px 0 8px; font-size: 13px; color: #b7c5d8; }
     input[type=file] { width: 100%; font-size: 12px; }
-    button { border: 0; background: #334155; color: white; padding: 6px 9px; border-radius: 6px; cursor: pointer; font-size: 12px; }
+    button {
+      min-height: 34px; border: 0; background: #334155; color: white; padding: 7px 10px;
+      border-radius: 7px; cursor: pointer; font-size: 12px; font-weight: 650;
+    }
     button:hover { background: #475569; }
-    .toolbar { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+    button.primary { background: #3864c9; }
+    button.primary:hover { background: #4775e5; }
+    button:disabled { opacity: .45; cursor: not-allowed; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; margin: 8px 0; }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 7px; margin: 8px 0; }
     .row { display: grid; grid-template-columns: 128px 1fr 42px; gap: 7px; align-items: center; margin: 5px 0; }
     .row label { font-size: 11px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: #dbe6f3; }
     .row span { font-size: 11px; text-align: right; color: #9ee6a8; font-variant-numeric: tabular-nums; }
     input[type=range] { width: 100%; accent-color: #7aa2ff; }
     #status { font-size: 12px; color: #9ee6a8; margin: 10px 0; line-height: 1.5; }
     .muted { font-size: 11px; color: #94a3b8; line-height: 1.5; }
+    details { margin-top: 14px; border-top: 1px solid rgba(255,255,255,.08); padding-top: 10px; }
+    summary { cursor: pointer; color: #b7c5d8; font-size: 13px; font-weight: 700; }
+    #caption {
+      position: fixed; right: 28px; bottom: 24px; z-index: 5; font-size: 28px; font-weight: 800;
+      color: #fff; text-shadow: 0 2px 16px rgba(0,0,0,.8); opacity: 0; transition: opacity .18s;
+      pointer-events: none;
+    }
+    #caption.show { opacity: 1; }
   </style>
 </head>
 <body>
   <div id="app"></div>
   <aside id="panel">
-    <h1>VRM Expression Preview</h1>
+    <h1>VRM Expression Demo</h1>
     <input id="file" type="file" accept=".vrm,.glb" />
     <div id="status">Load an extended VRM.</div>
+
+    <h2>Presets</h2>
+    <div class="grid" id="presetButtons"></div>
+
+    <h2>One-shot Motions</h2>
+    <div class="grid" id="motionButtons"></div>
+
+    <h2>Controls</h2>
     <div class="toolbar">
       <button id="reset">Reset</button>
       <button id="blink">Blink</button>
       <button id="speak">Speak test</button>
     </div>
-    <p class="muted">Use this only for local visual QA. It does not modify VRM files.</p>
-    <h2>Expressions</h2>
-    <div id="sliders"></div>
+    <p class="muted">
+      The bundled idle motion keeps arms relaxed while expressions are tested.
+      Advanced sliders are available for QA when needed.
+    </p>
+
+    <details>
+      <summary>Advanced expression sliders</summary>
+      <div id="sliders"></div>
+    </details>
   </aside>
+  <div id="caption"></div>
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>
