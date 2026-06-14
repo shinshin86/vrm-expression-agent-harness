@@ -1,0 +1,15 @@
+{
+  "name": "vrm-expression-agent-harness-webui",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@pixiv/three-vrm": "^3.4.1",
+    "three": "^0.180.0",
+    "vite": "^6.3.5"
+  }
+}

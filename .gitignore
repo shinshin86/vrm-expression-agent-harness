@@ -1,0 +1,21 @@
+# Dependencies and build outputs
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Local model assets. Do not publish user-owned models by default.
+*.vrm
+*.vrma
+*.glb
+*.gltf
+
+# Local work products
+workspaces/
+out/
+tmp/
+*.log
+.DS_Store
+
+# Keep placeholders
+!webui/public/models/.gitkeep
