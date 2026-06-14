@@ -1,5 +1,7 @@
 # VRM Expression Agent Harness
 
+![VRM Expression Agent Harness demo](docs/assets/vrm-expression-demo-logo.jpg)
+
 A documentation-first harness for using Codex or Claude Code to extend VRM facial expressions model by model, then verify the result in a local WebUI.
 
 [日本語版 README](README.ja.md)

@@ -1,5 +1,7 @@
 # VRM Expression Agent Harness
 
+![VRM Expression Agent Harness demo](docs/assets/vrm-expression-demo-logo.jpg)
+
 Codex や Claude Code にVRMの中身を調べてもらいながら、モデルごとに表情を拡張していくためのリポジトリです。
 
 このリポジトリは、VRMをまとめて自動変換するツールではありません。VRMは同じ形式のファイルでも、モデルによって顔メッシュの作り、モーフ名、既存表情、左右の向き、ライセンス、表情の品質がかなり違います。
