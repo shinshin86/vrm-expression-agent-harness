@@ -40,8 +40,6 @@ cd vrm-expression-agent-harness
 
 ### 2. 自分のVRMをローカルの作業フォルダに置く
 
-VRMファイルは公開リポジトリにコミットしないでください。
-
 ```sh
 mkdir -p workspaces/my-model/input
 cp /path/to/your-avatar.vrm workspaces/my-model/input/avatar.vrm
@@ -102,6 +100,8 @@ npm run dev
 
 表示されたViteのURLを開き、ファイルピッカーまたは `?model=/models/avatar_extended.vrm` で生成済みVRMを読み込んでください。デフォルト画面は、元のデモに近い `emote`、`gesture`、`speak`、ワンショットアニメのイベント操作UIです。細かい確認が必要な場合だけ、QA用の表情スライダーを開いてください。
 
+生成されたVRMの扱いは、元モデルのライセンスに従ってください。共有する場合は、元モデルの利用条件を確認してください。
+
 WebUIには、プレビュー時に腕が広がったポーズのままになりにくいよう、待機モーション用の `idle_loop.vrma` を同梱しています。このファイルは pixiv の ChatVRM 由来のMITライセンス配布物です。詳細は [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) を確認してください。
 
 ## リポジトリ構成
@@ -110,7 +110,7 @@ WebUIには、プレビュー時に腕が広がったポーズのままになり
 AGENTS.md                         AIエージェント向け基本ルール
 README.md                         英語README
 README.ja.md                      日本語README
-docs/                             詳細手順、成功条件、公開時の注意、WebUI説明
+docs/                             詳細手順、成功条件、WebUI説明
 docs/prompts/                     Codex / Claude Code 用プロンプト
 harness/                          チェックリスト、セルフレビュー、完了条件
 templates/                        INSPECTION / PLAN / EXPRESSIONS などのテンプレート
@@ -130,16 +130,3 @@ THIRD_PARTY_NOTICES.md            同梱している第三者配布物の表記
 - 推奨intensityを低めにする
 - VRMに焼き込まず、WebUIやランタイム側の合成レシピとして扱う
 - 無理に入れず、未対応として明記する
-
-## 公開時の注意
-
-以下はコミットしないでください。
-
-- ユーザー所有のVRM / VRMA / GLB / GLTF
-- 生成済みVRM
-- 生のAIエージェント会話ログ
-- ローカル絶対パス
-- ユーザー名やセッションID
-- 非公開情報を含むスクリーンショット
-
-生成されたVRMは、元モデルのライセンスを引き継ぎます。元モデルが再配布禁止の場合、生成したVRMも公開しないでください。

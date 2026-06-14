@@ -13,7 +13,7 @@ workspaces/<model-name>/
     scripts/
 ```
 
-Copy nothing into public docs unless it is sanitized.
+Use project-relative paths in reports whenever possible.
 
 ## Phase 1: Non-Destructive Inspection
 

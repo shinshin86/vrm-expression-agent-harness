@@ -28,7 +28,7 @@ git clone <this-repo-url>
 cd vrm-expression-agent-harness
 ```
 
-2. Put your VRM somewhere local, but do not commit it. Example:
+2. Put your VRM in a local workspace.
 
 ```sh
 mkdir -p workspaces/my-model/input
@@ -85,6 +85,8 @@ npm run dev
 
 Open the URL shown by Vite. Use the file picker, or `?model=/models/avatar_extended.vrm`, to load `workspaces/my-model/output/avatar_extended.vrm`. The default screen is an AITuber-style event demo with `emote`, `gesture`, `speak`, and one-shot animation buttons. Raw sliders are tucked under the QA section for detailed checks.
 
+Generated VRM files inherit the original model's license. Check the source model's license before sharing generated files.
+
 The WebUI bundles an idle VRMA motion so avatars do not stay in a T-pose or arms-out pose during preview. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution.
 
 ## What The Agent Must Do
@@ -114,7 +116,3 @@ templates/                        Output report and manifest templates
 webui/                            Local expression preview UI
 THIRD_PARTY_NOTICES.md            Third-party asset attribution
 ```
-
-## Public Repository Safety
-
-Do not commit user VRM files, generated VRM files, raw agent logs, local absolute paths, or private screenshots. See [docs/publication-safety.md](docs/publication-safety.md).

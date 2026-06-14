@@ -12,8 +12,8 @@ Given a user-owned VRM file, produce the best model-specific AITuber expression 
 - Never overwrite the input VRM.
 - Never assume a universal conversion algorithm is sufficient.
 - Do not invent geometry or expressions without source morph material.
-- Do not commit VRM/VRMA/GLB files unless the user explicitly confirms the license permits publication.
-- Do not leak local absolute paths, usernames, session IDs, private logs, or screenshots into public docs.
+- Keep source VRM/VRMA/GLB files and generated model files in the local workspace unless the user confirms they may be shared.
+- Keep reports focused on project-relative paths and model facts.
 - Every model-specific transformation script must live under that model's workspace output/scripts directory.
 - Run the self-review loop in `harness/self-review-loop.md` at least three times.
 
@@ -46,7 +46,7 @@ Unsupported is acceptable when the model lacks source morphs. Do not hide this.
 2. Plan review before modifying any output VRM.
 3. Structural verification after derivation.
 4. Visual WebUI review after generation.
-5. Publication safety review before final response.
+5. Asset and license review before final response.
 
 ## Final Response Requirements
 

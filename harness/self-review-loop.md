@@ -42,13 +42,13 @@ In WebUI, check:
 
 If a shape is bad, either remove it, lower the recommended intensity, or mark it experimental.
 
-## Pass 4: Publication Safety Review
+## Pass 4: Asset And License Review
 
 Before final response, check:
 
-- no private paths in public docs,
-- no raw agent logs copied,
-- no VRM/VRMA/GLB accidentally staged,
+- reports use project-relative paths where possible,
+- generated reports contain only relevant model and workflow facts,
+- source and generated VRM/VRMA/GLB files are handled according to the user's intent and the model license,
 - license constraints are reported.
 
 ## Required SELF_REVIEW.md Format

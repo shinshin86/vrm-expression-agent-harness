@@ -18,7 +18,7 @@
 - Issues found:
 - Fixes applied:
 
-## Pass 4: Publication Safety Review
+## Pass 4: Asset And License Review
 
 - Result:
 - Issues found:

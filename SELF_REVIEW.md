@@ -22,15 +22,15 @@ Fix: Added Quick Start instructions, workspace layout, exact prompt text, expect
 
 ## Pass 4: WebUI Review
 
-Finding: The preview app should not participate in conversion and should not hard-code model-specific expressions.
+Finding: The preview app should demonstrate the event-driven avatar controls while staying separate from conversion work.
 
-Fix: WebUI loads a local VRM via file picker, discovers expression names from the model, and creates sliders dynamically. It is explicitly documented as visual QA only.
+Fix: WebUI loads a local VRM via file picker or `?model=...`, exposes `emote`, `gesture`, `speak`, and one-shot animation buttons, and keeps detailed sliders in a folded QA section.
 
-## Pass 5: Publication Safety Review
+## Pass 5: Asset And License Review
 
-Finding: The public repository must not include VRM/VRMA/GLB files or raw logs.
+Finding: The repository should include only reusable harness files, the WebUI, and properly attributed third-party assets.
 
-Fix: `.gitignore` excludes model assets and local workspaces. Final file scan found no `.vrm`, `.vrma`, `.glb`, `.py`, or log files.
+Fix: `.gitignore` excludes local workspaces and generated model assets. The bundled idle motion is attributed in `THIRD_PARTY_NOTICES.md`.
 
 ## Remaining Risk
 
