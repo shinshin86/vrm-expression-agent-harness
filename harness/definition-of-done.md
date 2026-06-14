@@ -10,7 +10,7 @@ A model-specific expression extension is done only when all items below are true
 - Expression manifest exists.
 - Structural verification passed.
 - WebUI preview was performed or clearly documented as not run.
-- Button-first WebUI presets and one-shot motions were checked, not only raw sliders.
+- Event-driven WebUI buttons and one-shot motions were checked, not only raw sliders.
 - `EXPRESSIONS.md` includes recommended preset intensities and motion notes when applicable.
 - Self-review loop was completed at least three times.
 - Final response includes residual risks and license notes.

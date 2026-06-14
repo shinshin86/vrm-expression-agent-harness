@@ -71,8 +71,8 @@ Required workflow:
 - generate an expression manifest,
 - run at least three self-review passes using harness/self-review-loop.md,
 - prepare the output so I can load it in webui/ and inspect all expressions,
-- evaluate the result with the button-first WebUI, not only with raw sliders,
-- make Happy / Angry / Sad / Surprised / Worried / Wink and the one-shot motions such as Laugh / Pout / Teary look natural when the model supports them,
+- evaluate the result with the event-driven WebUI, not only with raw sliders,
+- make the WebUI buttons `happy`, `angry`, `sad`, `relaxed`, `surprised`, `困り顔`, `ドヤ顔`, `ウインク`, `ぎょっ`, and the one-shot motions `笑い`, `ぷんぷん`, `うるうる` look natural when the model supports them,
 - document recommended preset intensities and any one-shot motion recipes in EXPRESSIONS.md,
 - lower recommended intensities or mark expressions as experimental/unsupported if they look too strong or broken in WebUI,
 - assume webui/public/idle_loop.vrma is used for the preview and check the face and upper-body framing with that idle motion.
@@ -98,7 +98,7 @@ npm install
 npm run dev
 ```
 
-表示されたViteのURLを開き、ファイルピッカーから生成済みVRMを読み込んでください。プリセットボタンや短い表情アニメのボタンで動きを確認できます。細かい確認が必要な場合は、Advancedのスライダーも使えます。
+表示されたViteのURLを開き、ファイルピッカーまたは `?model=/models/avatar_extended.vrm` で生成済みVRMを読み込んでください。デフォルト画面は、元のデモに近い `emote`、`gesture`、`speak`、ワンショットアニメのイベント操作UIです。細かい確認が必要な場合だけ、QA用の表情スライダーを開いてください。
 
 WebUIには、プレビュー時に腕が広がったポーズのままになりにくいよう、待機モーション用の `idle_loop.vrma` を同梱しています。このファイルは pixiv の ChatVRM 由来のMITライセンス配布物です。詳細は [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) を確認してください。
 

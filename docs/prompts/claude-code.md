@@ -25,8 +25,8 @@ Constraints:
 - Verify GLB/VRM structure.
 - Generate INSPECTION.md, PLAN.md, EXPRESSIONS.md, VERIFY.md, SELF_REVIEW.md.
 - Run at least three self-review passes.
-- Evaluate the generated VRM in the button-first WebUI, not only with raw sliders.
-- Make Happy / Angry / Sad / Surprised / Worried / Wink and one-shot motions such as Laugh / Pout / Teary look natural when the model supports them.
+- Evaluate the generated VRM in the event-driven WebUI, not only with raw sliders.
+- Make the WebUI buttons `happy`, `angry`, `sad`, `relaxed`, `surprised`, `困り顔`, `ドヤ顔`, `ウインク`, `ぎょっ`, and the one-shot motions `笑い`, `ぷんぷん`, `うるうる` look natural when the model supports them.
 - Document recommended preset intensities and one-shot motion recipes in EXPRESSIONS.md.
 - Lower recommended intensities or mark expressions as experimental/unsupported if they look too strong or broken in WebUI.
 - Assume webui/public/idle_loop.vrma is used for preview and check face and upper-body framing with that idle motion.

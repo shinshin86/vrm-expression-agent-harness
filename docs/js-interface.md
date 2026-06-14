@@ -26,11 +26,16 @@ avatar.reset();
 
 ## WebUI Requirement
 
-The WebUI in this repository is intentionally generic:
+The WebUI in this repository should stay close to the original AITuber demo:
 
 - user loads a local VRM through a file picker,
 - expressions are discovered from the loaded VRM,
-- each expression gets a slider,
-- the user compares results against `EXPRESSIONS.md`.
+- the main UI exposes `emote`, `gesture`, `speak`, and one-shot animation buttons,
+- `window.avatar` exposes the same event-style API shown above,
+- sliders exist only as a folded QA surface,
+- the user compares button behavior and detailed sliders against `EXPRESSIONS.md`.
 
-Model-specific composite presets may be added by the agent inside the user's workspace when useful, but they should not be hard-coded as universal behavior.
+Model-specific work should focus on making the VRM support these runtime calls.
+The demo UI may include stable, broadly useful recipes such as `困り顔`,
+`ドヤ顔`, `ウインク`, and `ぎょっ`, but the conversion work remains
+model-specific and inspection-driven.

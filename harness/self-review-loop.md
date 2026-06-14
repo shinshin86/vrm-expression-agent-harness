@@ -32,8 +32,8 @@ If any check fails, fix the script and regenerate.
 In WebUI, check:
 
 - each added expression at 0.25, 0.5, 1.0,
-- button-first WebUI presets such as Happy, Angry, Sad, Surprised, Worried, and Wink,
-- one-shot motions such as Laugh, Pout, and Teary when supported,
+- event-driven WebUI buttons such as `happy`, `angry`, `sad`, `relaxed`, `surprised`, `困り顔`, `ドヤ顔`, `ウインク`, and `ぎょっ`,
+- one-shot motions such as `笑い`, `ぷんぷん`, and `うるうる` when supported,
 - important combinations,
 - blink + emotion interaction,
 - viseme + emotion interaction,

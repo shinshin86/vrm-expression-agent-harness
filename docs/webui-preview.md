@@ -12,13 +12,14 @@ npm install
 npm run dev
 ```
 
-Open the Vite URL and use the file picker to load the generated VRM.
-The main controls are preset and one-shot motion buttons. Detailed sliders are
-available under "Advanced expression sliders".
+Open the Vite URL and use the file picker, or `?model=/models/avatar_extended.vrm`,
+to load the generated VRM. The default surface is an AITuber-style event demo:
+`emote`, `gesture`, `speak`, and one-shot animation buttons. Detailed sliders
+are available under the QA section.
 
 ## What To Check
 
-- the preset buttons and one-shot motion buttons,
+- the `emote`, `gesture`, `speak`, and one-shot motion buttons,
 - all expressions listed in `EXPRESSIONS.md`,
 - expression intensity at 0.25, 0.5, 1.0,
 - important composite recipes,
